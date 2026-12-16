@@ -4,19 +4,60 @@ navigation:
   title: About
 toc: true
 ---
-## What features does OpenAtlas Discovery offer?
 
-We aim to make it as **accessible** as possible: Through our designed frontend, your research data is presented in a way that's easily navigable for end-users, providing a guided navigation experience through your data. The presentation platform is also aimed at domain experts, making your research even more visible.
 
-It's **visual**: OpenAtlas Discovery aims to visualize your data using a complex map and network visualization.
 
-And it's **configurable**: You can customize the page itself using the integrated **Content Management System** (in short CMS). This allows you to add your project logos, change colors, configure the map and network visualizations, create an individual team page, add new subpages, and all of this is quite user-friendly. This ease of use was very important to us in developing OpenAtlas Discovery to make sure that even non-techy researchers are not afraid of working with the cms and configuring their presentation site themselves.\
-OpenAtlas Discovery consists of two parts: Firstly, the pages that showcase your research data provided and designed by us and secondly, the pages that are customizable using an integrated CMS, such as the page where you introduce your project team or even the landing page.
 
-## How does OpenAtlas and OpenAtlas Discovery work together?
 
-Researchers manage their research data using the OpenAtlas instance and can then connect their Discovery instance via the API. Since the system uses [CIDOC-CRM](https://cidoc-crm.org/) as an ontology, data input and output are both quite flexible. 
-The first step to setting up an OpenAtlas Discovery instance as a researcher is configuring it via the CMS. The layout, colors and even the main visualizsations are customizable. 
+The two
+Burnett chapters have already considerably enriched our investigation. They
+have also demonstrated that several elements of our initial hypothesis are
+firmly embedded in existing historiography.
+
+What remains
+particularly promising is the systematic investigation of the relationship
+between intellectual expectations, comparative awareness and textual
+selection, tested across different disciplines and intellectual traditions.
+
+The most
+productive outcome of this second reading may be that we no longer have to
+conceive the Mediterranean intellectual commonwealth primarily as an
+environment in which different traditions recognised and remedied their
+deficiencies.
+
+We can
+investigate it instead as an environment in which internally developing
+intellectual traditions encountered additional possibilities for their own
+development.
+
+That is a
+richer historical problem, and potentially a more productive foundation for
+both *Mobile Translators* and RENEWAL.
+
+The three
+diagrams supplied here are my analytical reconstructions, not figures
+reproduced from Burnett. Their downloadable versions use simplified layouts
+with bibliographical attribution and printed page references. The wider
+bibliography and proposed comparative explanations still require independent
+investigation.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ![Model](/assets/images/model.png "Model")
 
