@@ -21,10 +21,10 @@
     ]
   },
   "colors": {
-    "brand": "#b8cf5b",
-    "geojsonPoints": "#69c0ef",
-    "geojsonAreaCenterPoints": "#b8cf5b",
-    "geojsonMovement": "#D0031E"
+    "brand": "#A43F36",
+    "geojsonPoints": "#356779",
+    "geojsonAreaCenterPoints": "#B49A65",
+    "geojsonMovement": "#A43F36"
   },
   "twitter": "@openatlas_eu",
   "detailView": [
