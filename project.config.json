@@ -1,9 +1,9 @@
 {
   "logos": {
-    "light": "/assets/images/logo.svg",
-    "dark": "/assets/images/logo.svg",
-    "withTextLight": "/assets/images/logo-with-text-light.svg",
-    "withTextDark": "/assets/images/logo-with-text-dark.svg"
+    "light": "/assets/images/mobile_translators_monogram.svg",
+    "dark": "/assets/images/mobile_translators_monogram_dark.svg",
+    "withTextLight": "/assets/images/mobile_translators_logo.svg",
+    "withTextDark": "/assets/images/mobile_translators_logo_dark.svg"
   },
   "imprint": "acdh",
   "network": {
@@ -84,12 +84,25 @@
     }
   ],
   "footer": {
-    "partner_logos": []
+    "partner_logos": [
+      {
+        "name": "Central European University",
+        "url": "https://www.ceu.edu/",
+        "light": "/assets/images/central-european-university-seeklogo.svg",
+        "dark": "/assets/images/960px-central_european_university_logo.svg.png"
+      },
+      {
+        "name": "Austrian Science Fund",
+        "url": "https://www.fwf.ac.at/en/",
+        "light": "/assets/images/fwf_logo_zusatz_dunkelblau_rgb_en.svg",
+        "dark": "/assets/images/fwf_logo_zusatz_dunkelblau_rgb_en.svg"
+      }
+    ]
   },
-  "fullscreen": true,
+  "fullscreen": false,
   "defaultLocale": "en",
   "map": {
-    "startPage": true,
+    "startPage": false,
     "mapDisplayedSystemClasses": [
       "place",
       "feature"
