@@ -5,10 +5,7 @@ navigation:
 image:
   light: /assets/images/mobile_translators_logo.svg
   dark: /assets/images/mobile_translators_logo_dark.svg
-leadIn: |-
-  
-
-  ![](/assets/images/01_greek_chrysostom.jpg)
+leadIn: "![]()"
 links:
   - label: Data
     href: /visualization?mode=table
@@ -17,4 +14,4 @@ links:
   - label: Network
     href: /visualization?mode=network
 ---
-x
+![Left: Bodleian Libraries, University of Oxford, MS Cromwell 19, p. 1, CC BY-NC 4.0. Centre: Angelino Dulcert, 1339, BnF, GE B 696 (RES), Gallica. Right: University of Pennsylvania Libraries, LJS 25, f. 69r, public domain.](/assets/images/mobile_translators_homepage_triptych.jpg "Greek intellectual traditions, Mediterranean mobility and Latin reception")
