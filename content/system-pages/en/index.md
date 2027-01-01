@@ -5,19 +5,10 @@ navigation:
 image:
   light: /assets/images/mobile_translators_logo.svg
   dark: /assets/images/mobile_translators_logo_dark.svg
-leadIn: >-
-  How did Greek knowledge become part of the intellectual world of the medieval
-  Latin West?
+leadIn: |-
+  
 
-
-
-
-  Mobile Translators and Greek Knowledge, 1050–1350 investigates the role of translators, their mobility and their intellectual and institutional networks in the transmission of Greek texts and knowledge.
-
-
-
-
-  Explore the people, places, texts and networks behind this process.
+  ![](/assets/images/01_greek_chrysostom.jpg)
 links:
   - label: Data
     href: /visualization?mode=table
