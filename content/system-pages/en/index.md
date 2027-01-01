@@ -21,6 +21,9 @@ leadIn: >-
 
 
   ![]()
+
+
+  ![]()
 links:
   - label: Data
     href: /visualization?mode=table
@@ -29,7 +32,7 @@ links:
   - label: Network
     href: /visualization?mode=network
 ---
-*Greek intellectual traditions, Mediterranean mobility and Latin reception* 
+
 
 
 
