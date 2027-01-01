@@ -1,21 +1,23 @@
 ---
-title: OpenAtlas Discovery
-navigation: false
+title: Mobile Translators and Greek Knowledge, 1050–1350
+navigation:
+  title: Home (EN)
 image:
-  light: /assets/images/logo-with-text-light.svg
-  dark: /assets/images/logo-with-text-dark.svg
+  light: /assets/images/mobile_translators_logo.svg
+  dark: /assets/images/mobile_translators_logo_dark.svg
 leadIn: >-
-  OpenAtlas Discovery is a presentation site template for a database system
-  called OpenAtlas that is used by various Digital Humanities projects from
-  different domains. Researchers can easily enter and manage their data in
-  OpenAtlas and can then setup a presentation site using OpenAtlas Discovery
-  that already provides customizable visualizations for their data.\
+  How did Greek knowledge become part of the intellectual world of the medieval
+  Latin West?
 
-  OpenAtlas Discovery is fully open-source and downloadable via **[GitHub](https://github.com/acdh-oeaw/openatlas-discovery)**. \
 
-  \
 
-  **Explore our visualizations here:**
+
+  Mobile Translators and Greek Knowledge, 1050–1350 investigates the role of translators, their mobility and their intellectual and institutional networks in the transmission of Greek texts and knowledge.
+
+
+
+
+  Explore the people, places, texts and networks behind this process.
 links:
   - label: Data table
     href: /visualization?mode=table
